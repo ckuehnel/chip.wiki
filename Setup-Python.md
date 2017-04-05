@@ -1,7 +1,7 @@
 # Setup Python
 
 If you want to use Python as programming language for your application you have to install some packages.
-This is an example workin for my needs.
+This is an example working for my needs.
 
 `$ sudo apt-get install python` \
 `$ python –version`\
